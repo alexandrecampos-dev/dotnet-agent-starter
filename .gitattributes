@@ -1,0 +1,10 @@
+# Normalize line endings: let Git decide on checkout, store LF in the repo.
+* text=auto
+
+*.cs        text diff=csharp
+*.csproj    text
+*.props     text
+*.json      text
+*.yml       text
+*.http      text
+*.md        text
