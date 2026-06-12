@@ -1,5 +1,7 @@
 # dotnet-agent-starter
 
+**🇺🇸 English** | [🇧🇷 Português](README.pt-BR.md)
+
 A small, **production-minded** reference for building an AI agent in .NET — the parts a demo
 usually skips: clean layering, server-side tool authorization, prompt-injection guardrails,
 human-in-the-loop for risky actions, audit, and security evals that run in CI.
