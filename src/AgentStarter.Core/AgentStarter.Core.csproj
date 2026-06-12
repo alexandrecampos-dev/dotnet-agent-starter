@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!--
+    Core has ZERO dependencies. No AI, no EF, no web. It is the business domain.
+    This is deliberate: the rules live here and stay testable forever, regardless
+    of which model, framework, or transport sits on top.
+  -->
+
+</Project>

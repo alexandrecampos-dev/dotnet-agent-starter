@@ -1,0 +1,26 @@
+<Project>
+  <!--
+    Central Package Management. All package versions live here, in one place.
+    Versions validated 2026-06-11. Note: Microsoft.Agents.AI is in release-candidate
+    (prerelease) and its API can still change. The IChatClient contract from
+    Microsoft.Extensions.AI is stable and shields the rest of the code from churn.
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- AI foundation -->
+    <PackageVersion Include="Microsoft.Agents.AI" Version="1.0.0-rc2" />
+    <PackageVersion Include="Microsoft.Extensions.AI" Version="10.7.0" />
+    <!-- Optional providers (only used when you switch Llm:Provider away from "stub") -->
+    <PackageVersion Include="Microsoft.Extensions.AI.OpenAI" Version="10.7.0" />
+    <PackageVersion Include="OllamaSharp" Version="5.4.25" />
+    <!-- Hosting / DI -->
+    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.3" />
+    <!-- Tests -->
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageVersion Include="xunit" Version="2.9.2" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+</Project>

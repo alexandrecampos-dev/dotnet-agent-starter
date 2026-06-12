@@ -1,0 +1,14 @@
+## .NET
+bin/
+obj/
+*.user
+.vs/
+artifacts/
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## Local secrets (never commit real keys)
+appsettings.*.Local.json
+*.env

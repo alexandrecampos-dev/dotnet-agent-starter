@@ -1,0 +1,29 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "9.0.x"
+
+      - name: Restore
+        run: dotnet restore DotnetAgentStarter.slnx
+
+      - name: Build
+        run: dotnet build DotnetAgentStarter.slnx -c Release --no-restore
+
+      # Unit tests AND the adversarial security evals run here.
+      # A failing eval blocks the merge, exactly like a failing unit test.
+      - name: Test + security evals
+        run: dotnet test DotnetAgentStarter.slnx -c Release --no-build

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AgentStarter.Core\AgentStarter.Core.csproj" />
+    <ProjectReference Include="..\AgentStarter.Agent\AgentStarter.Agent.csproj" />
+    <ProjectReference Include="..\AgentStarter.Infrastructure\AgentStarter.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
